@@ -1,4 +1,4 @@
-# University Multimodal AI Assignment
+# Multimodal AI Assignment
 
 This repository implements **three distinct architectural approaches** for building multimodal AI systems, as required by the assignment.
 
